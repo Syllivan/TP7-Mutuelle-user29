@@ -1,0 +1,45 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    padding: 20px;
+}
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+header {
+    background: #2ecc71;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+h1 { font-size: 1.8em; }
+form { padding: 30px; }
+.form-group { margin-bottom: 18px; }
+label { display:block; margin-bottom:6px; font-weight:bold; color:#333; }
+input[type="text"], input[type="number"] {
+    width:100%; padding:12px; border:2px solid #ddd; border-radius:8px; font-size:16px;
+}
+h2 { margin:25px 0 15px; color:#2c3e50; border-bottom:2px solid #2ecc71; padding-bottom:8px; }
+.question {
+    margin:18px 0; padding:15px; background:#f8f9fa; border-radius:10px;
+}
+.question p { margin-bottom:10px; font-weight:500; }
+.question label { margin-right:20px; font-weight:normal; }
+button {
+    background:#2ecc71; color:white; padding:14px 40px; font-size:18px;
+    border:none; border-radius:8px; cursor:pointer; margin-top:20px; width:100%; font-weight:bold;
+}
+button:hover { background:#27ae60; }
+.resultat {
+    padding:30px; background:#f8f9fa; text-align:center;
+}
+.resultat h2 { color:#2ecc71; margin-bottom:20px; }
+.resultat p { font-size:1.3em; margin:12px 0; }
+#retour { margin-top:25px; background:#3498db; color:white; }

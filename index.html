@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mutuelle Yapadaj - Inscription</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Formulaire d'inscription à la mutuelle Yapadaj</h1>
+        </header>
+
+        <form id="formulaire">
+            <div class="form-group">
+                <label>Nom :</label>
+                <input type="text" id="nom" required>
+            </div>
+            <div class="form-group">
+                <label>Prénom :</label>
+                <input type="text" id="prenom" required>
+            </div>
+            <div class="form-group">
+                <label>Âge :</label>
+                <input type="number" id="age" min="16" max="100" required>
+            </div>
+
+            <h2>Questionnaire de Santé</h2>
+            
+            <div class="question">
+                <p>1. Avez-vous des antécédents familiaux de maladies graves ?</p>
+                <label><input type="radio" name="q1" value="Oui" required> Oui</label>
+                <label><input type="radio" name="q1" value="Non"> Non</label>
+            </div>
+            <div class="question">
+                <p>2. Fumez-vous régulièrement ?</p>
+                <label><input type="radio" name="q2" value="Oui" required> Oui</label>
+                <label><input type="radio" name="q2" value="Non"> Non</label>
+            </div>
+            <div class="question">
+                <p>3. Avez-vous une vie sédentaire (moins de 30 min d'activité physique par jour) ?</p>
+                <label><input type="radio" name="q3" value="Oui" required> Oui</label>
+                <label><input type="radio" name="q3" value="Non"> Non</label>
+            </div>
+            <div class="question">
+                <p>4. Prenez-vous des médicaments de façon chronique ?</p>
+                <label><input type="radio" name="q4" value="Oui" required> Oui</label>
+                <label><input type="radio" name="q4" value="Non"> Non</label>
+            </div>
+            <div class="question">
+                <p>5. Avez-vous subi une hospitalisation dans les deux dernières années ?</p>
+                <label><input type="radio" name="q5" value="Oui" required> Oui</label>
+                <label><input type="radio" name="q5" value="Non"> Non</label>
+            </div>
+
+            <button type="submit">Envoyer mon dossier</button>
+        </form>
+
+        <div id="resultat" class="resultat" style="display: none;"></div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
